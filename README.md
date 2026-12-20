@@ -22,6 +22,8 @@ I build AI agents, workflow automations and web applications that connect to rea
 
 ## Work together
 
+[Explore services and deliverables](https://akashworks.online/services) · [Read the case studies](https://akashworks.online/case-studies)
+
 Have a workflow to automate or an agent to integrate? Email me with the process, systems involved and the outcome you need. I can help scope a focused first delivery.
 
 Meaningful pull requests and technical feedback are welcome on the project repositories.
